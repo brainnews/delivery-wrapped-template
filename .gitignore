@@ -1,0 +1,10 @@
+.DS_Store
+build/
+__pycache__/
+photos/*
+!photos/.gitkeep
+photos.tsv
+batch.tsv
+*.m4a
+*.mp3
+*.wav
